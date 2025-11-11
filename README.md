@@ -1,5 +1,7 @@
 # 🛒 Carrinho de Compras: Sistema de inclusão de itens
 
+[Acessar demostração Online](https://kauanterrao.github.io/Desafio-JavaScript---Carrinho-de-Compras/)
+
 ---
 
 ## Este projeto utiliza uma página HTML para sua execução. Ele simula a inclusão de produtos listados na página, somando automaticamente o valor total dos itens adicionados. É possível incluir múltiplos produtos, bem como limpar completamente o carrinho de compras.
@@ -59,5 +61,5 @@
 
 ## ✏️ Autor
 
-**Kauan Da S. Terrão**
+**Kauan Da S. Terrão**  
 [Meu GitHub](https://github.com/KauanTerrao)
